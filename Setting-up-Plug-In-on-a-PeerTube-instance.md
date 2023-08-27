@@ -7,7 +7,7 @@ This for the admins
 - Click settings when install is complete
 
 **Lightning address**
-This should really be a @getalby address until more wallets support Keysend.
+This should really be a @getalby address until more wallets support Keysend. This is the lightning address used for the Instance split and site donations. 
  
 **Requires split for host**
 This is for an instance support split. This is counted as a fee in the value block. set to 0 to disable

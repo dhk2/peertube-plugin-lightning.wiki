@@ -1,3 +1,5 @@
+PeerTube Sysops with the Lightning Plug In can enable users of the instance to authorize their Alby wallet and boost creators directly in any browser.
+
 First You will need to get an API client ID and secret key.
     
 - Go to [getalby desktop](https://getalby.com/user)
